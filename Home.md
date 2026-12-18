@@ -29,6 +29,7 @@ classDiagram
   class Plan {
     name
     period
+    generalObjective
     version
   }
   class StrategicObjective {
